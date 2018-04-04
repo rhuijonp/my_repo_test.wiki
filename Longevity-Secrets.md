@@ -1,5 +1,5 @@
 
-# Logevitiy Secrets 
+# Longevitiy Secrets 
 
 Most people want to leave the longest they can, but what can people do they accomplish their goal?
 
