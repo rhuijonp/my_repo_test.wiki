@@ -23,5 +23,5 @@ But can you do if you cannot afford moving to one of those places? Here are a fe
 * Try to keep busy and part of the community.
 
 Have a happy and long live!!!
+![Old Couple Picture](https://i.imgur.com/eS5zUvh.jpg)
 
-![Old Couple Picture](old-couple.jpg)
